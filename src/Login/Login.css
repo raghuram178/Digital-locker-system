@@ -1,0 +1,29 @@
+.lform {
+    background: rgba(255, 255, 255, 0.616);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.231);
+    width: 300px;
+    box-sizing: border-box;
+    text-align:center;
+}
+
+.formlogin {
+    margin-bottom: 15px;
+
+}
+
+.formlogin label {
+    text-align: left;
+    font-weight:600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.formlogin input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid rgba(48, 203, 118, 0.265);
+    border-radius: 4px;
+}
